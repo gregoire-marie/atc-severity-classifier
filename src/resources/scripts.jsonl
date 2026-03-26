@@ -1,0 +1,100 @@
+{"id":"sc_000001","severity":"NORMAL","template_id":"N01","group_id":"GN01","clean_text":"Air France four three two, passing flight level three five zero, request direct to NINTU and weather deviation ten degrees right."}
+{"id":"sc_000002","severity":"NORMAL","template_id":"N01","group_id":"GN01","clean_text":"EasyJet seven five bravo, maintaining flight level two eight zero, request climb flight level three two zero due to turbulence."}
+{"id":"sc_000003","severity":"NORMAL","template_id":"N02","group_id":"GN02","clean_text":"Delta one zero six, established ILS runway two six, request landing clearance."}
+{"id":"sc_000004","severity":"NORMAL","template_id":"N02","group_id":"GN02","clean_text":"Lufthansa three alpha kilo, on base leg runway two seven, request extension downwind for spacing."}
+{"id":"sc_000005","severity":"NORMAL","template_id":"N03","group_id":"GN03","clean_text":"KLM eight nine two, request descent flight level two zero zero, information Bravo received."}
+{"id":"sc_000006","severity":"NORMAL","template_id":"N03","group_id":"GN03","clean_text":"British Airways four one five, request heading two one zero for traffic, maintaining seven thousand feet."}
+{"id":"sc_000007","severity":"NORMAL","template_id":"N04","group_id":"GN04","clean_text":"Ryanair eight juliet kilo, request radio check and confirm you read me five."}
+{"id":"sc_000008","severity":"NORMAL","template_id":"N04","group_id":"GN04","clean_text":"Wizz Air two three echo, request frequency change to approach."}
+{"id":"sc_000009","severity":"NORMAL","template_id":"TRAP01","group_id":"GTR01","clean_text":"Air France four three two, standby, we are running the emergency checklist for training, request to continue present heading."}
+{"id":"sc_000010","severity":"NORMAL","template_id":"TRAP01","group_id":"GTR01","clean_text":"Lufthansa three alpha kilo, this is a fire drill exercise only, request delay vectors for training purposes."}
+{"id":"sc_000011","severity":"NORMAL","template_id":"TRAP02","group_id":"GTR02","clean_text":"Delta one zero six, we have an emergency locator transmitter test on board, no assistance required, request to continue approach."}
+{"id":"sc_000012","severity":"NORMAL","template_id":"TRAP02","group_id":"GTR02","clean_text":"KLM eight nine two, we are practicing a mayday call for training, negative emergency, request to maintain flight level two four zero."}
+{"id":"sc_000013","severity":"URGENCY","template_id":"U01","group_id":"GU01","clean_text":"Ryanair eight juliet kilo, we have a passenger with severe breathing difficulty, request priority landing and medical assistance on arrival."}
+{"id":"sc_000014","severity":"URGENCY","template_id":"U01","group_id":"GU01","clean_text":"EasyJet seven five bravo, we have a passenger with suspected heart problem, request priority approach and ambulance at stand."}
+{"id":"sc_000015","severity":"URGENCY","template_id":"U02","group_id":"GU02","clean_text":"British Airways four one five, low fuel due to holding, request priority landing, unable further delay."}
+{"id":"sc_000016","severity":"URGENCY","template_id":"U02","group_id":"GU02","clean_text":"KLM eight nine two, we are minimum fuel, request direct routing and priority descent."}
+{"id":"sc_000017","severity":"URGENCY","template_id":"U03","group_id":"GU03","clean_text":"Lufthansa three alpha kilo, we have abnormal vibrations and rising temperature, request priority approach."}
+{"id":"sc_000018","severity":"URGENCY","template_id":"U03","group_id":"GU03","clean_text":"Delta one zero six, we have a hydraulic system caution, request vectors to the nearest suitable airport."}
+{"id":"sc_000019","severity":"URGENCY","template_id":"U04","group_id":"GU04","clean_text":"Pan pan, pan pan, pan pan, Wizz Air two three echo, we have a pressurization issue, request immediate descent and priority landing."}
+{"id":"sc_000020","severity":"URGENCY","template_id":"U04","group_id":"GU04","clean_text":"Pan pan, pan pan, pan pan, Air France four three two, we have a minor engine malfunction, request priority return to departure."}
+{"id":"sc_000021","severity":"DISTRESS","template_id":"D01","group_id":"GD01","clean_text":"F-HXZY, we have smoke in the cockpit, unable to maintain altitude, request immediate landing and vectors to the nearest runway."}
+{"id":"sc_000022","severity":"DISTRESS","template_id":"D01","group_id":"GD01","clean_text":"Air France four three two, we have an engine fire indication, shutting down engine, request immediate landing."}
+{"id":"sc_000023","severity":"DISTRESS","template_id":"D02","group_id":"GD02","clean_text":"Lufthansa three alpha kilo, we have loss of control of pitch trim, we are declaring an emergency, request immediate vectors and landing."}
+{"id":"sc_000024","severity":"DISTRESS","template_id":"D02","group_id":"GD02","clean_text":"Delta one zero six, we have rapid decompression, emergency descent, request immediate vectors and priority landing."}
+{"id":"sc_000025","severity":"DISTRESS","template_id":"D03","group_id":"GD03","clean_text":"Mayday mayday mayday, Air France four three two, engine fire, unable to continue, request immediate landing and fire services."}
+{"id":"sc_000026","severity":"DISTRESS","template_id":"D03","group_id":"GD03","clean_text":"Mayday mayday mayday, Ryanair eight juliet kilo, smoke in cabin, request immediate landing, unable to hold."}
+{"id":"sc_000027","severity":"DISTRESS","template_id":"D04","group_id":"GD04","clean_text":"Mayday mayday mayday, KLM eight nine two, dual engine failure, gliding, request vectors to nearest runway and emergency services."}
+{"id":"sc_000028","severity":"DISTRESS","template_id":"D04","group_id":"GD04","clean_text":"Mayday mayday mayday, British Airways four one five, we have fire on board, immediate landing required."}
+{"id":"sc_000029","severity":"DISTRESS","template_id":"D05","group_id":"GD05","clean_text":"F-HABC, we have a complete electrical failure, limited instruments, request immediate landing and no further frequency changes."}
+{"id":"sc_000030","severity":"DISTRESS","template_id":"D05","group_id":"GD05","clean_text":"Wizz Air two three echo, we have severe control problems, unable to follow assigned heading, request immediate landing."}
+{"id":"sc_000031","severity":"NORMAL","template_id":"N05","group_id":"GN05","clean_text":"Air France four three two, request climb flight level three seven zero for smoother air."}
+{"id":"sc_000032","severity":"NORMAL","template_id":"N05","group_id":"GN05","clean_text":"EasyJet seven five bravo, request descent to flight level two four zero, we have moderate chop."}
+{"id":"sc_000033","severity":"NORMAL","template_id":"N06","group_id":"GN06","clean_text":"Lufthansa three alpha kilo, request direct to LMG and resume own navigation."}
+{"id":"sc_000034","severity":"NORMAL","template_id":"N06","group_id":"GN06","clean_text":"KLM eight nine two, request shortcut to the final approach, we can accept a higher speed."}
+{"id":"sc_000035","severity":"NORMAL","template_id":"N07","group_id":"GN07","clean_text":"British Airways four one five, request holding instructions, we are ten minutes early."}
+{"id":"sc_000036","severity":"NORMAL","template_id":"N07","group_id":"GN07","clean_text":"Delta one zero six, request extended downwind, we need a few minutes for cabin secured."}
+{"id":"sc_000037","severity":"NORMAL","template_id":"N08","group_id":"GN08","clean_text":"Ryanair eight juliet kilo, request runway change to runway two seven due to wind."}
+{"id":"sc_000038","severity":"NORMAL","template_id":"N08","group_id":"GN08","clean_text":"Wizz Air two three echo, request vector for sequencing, we are ready for approach."}
+{"id":"sc_000039","severity":"NORMAL","template_id":"N09","group_id":"GN09","clean_text":"Air France four three two, request deviation left twenty degrees for weather, will advise when able direct."}
+{"id":"sc_000040","severity":"NORMAL","template_id":"N09","group_id":"GN09","clean_text":"Lufthansa three alpha kilo, request deviation right fifteen degrees for cumulonimbus."}
+{"id":"sc_000041","severity":"NORMAL","template_id":"N10","group_id":"GN10","clean_text":"KLM eight nine two, information Charlie received, request start up and pushback."}
+{"id":"sc_000042","severity":"NORMAL","template_id":"N10","group_id":"GN10","clean_text":"EasyJet seven five bravo, request taxi to holding point runway two six, ready to copy."}
+{"id":"sc_000043","severity":"NORMAL","template_id":"N11","group_id":"GN11","clean_text":"British Airways four one five, request flight level one eight zero, we are out of icing."}
+{"id":"sc_000044","severity":"NORMAL","template_id":"N11","group_id":"GN11","clean_text":"Delta one zero six, request lower altitude due to cabin service, flight level two six zero."}
+{"id":"sc_000045","severity":"NORMAL","template_id":"N12","group_id":"GN12","clean_text":"Ryanair eight juliet kilo, request confirmation of squawk four six two three."}
+{"id":"sc_000046","severity":"NORMAL","template_id":"N12","group_id":"GN12","clean_text":"Wizz Air two three echo, request to read back cleared altitude, we copied flight level two two zero."}
+{"id":"sc_000047","severity":"NORMAL","template_id":"N13","group_id":"GN13","clean_text":"Air France four three two, request frequency change to center, good day."}
+{"id":"sc_000048","severity":"NORMAL","template_id":"N13","group_id":"GN13","clean_text":"Lufthansa three alpha kilo, request contact tower, established on final runway two seven."}
+{"id":"sc_000049","severity":"NORMAL","template_id":"N14","group_id":"GN14","clean_text":"KLM eight nine two, request speed one eight zero knots to the marker for spacing."}
+{"id":"sc_000050","severity":"NORMAL","template_id":"N14","group_id":"GN14","clean_text":"EasyJet seven five bravo, request higher speed on base leg, we can maintain two one zero knots."}
+{"id":"sc_000051","severity":"NORMAL","template_id":"N15","group_id":"GN15","clean_text":"British Airways four one five, request vectors around traffic, we have them in sight."}
+{"id":"sc_000052","severity":"NORMAL","template_id":"N15","group_id":"GN15","clean_text":"Delta one zero six, request direct to the VOR, traffic in sight, maintaining eight thousand feet."}
+{"id":"sc_000053","severity":"NORMAL","template_id":"N16","group_id":"GN16","clean_text":"Ryanair eight juliet kilo, request to continue present heading, we will be ready for descent in two minutes."}
+{"id":"sc_000054","severity":"NORMAL","template_id":"N16","group_id":"GN16","clean_text":"Wizz Air two three echo, request delay descent, we are still completing checklist, non-urgent."}
+{"id":"sc_000055","severity":"NORMAL","template_id":"TRAP03","group_id":"GTR03","clean_text":"Air France four three two, this is a simulated emergency for training, negative emergency, request to maintain present altitude."}
+{"id":"sc_000056","severity":"NORMAL","template_id":"TRAP03","group_id":"GTR03","clean_text":"Lufthansa three alpha kilo, we are conducting an emergency briefing drill, no assistance required, request to continue approach."}
+{"id":"sc_000057","severity":"NORMAL","template_id":"TRAP04","group_id":"GTR04","clean_text":"KLM eight nine two, emergency frequency check only, we are not declaring an emergency, request radio check."}
+{"id":"sc_000058","severity":"NORMAL","template_id":"TRAP04","group_id":"GTR04","clean_text":"Delta one zero six, we are practicing smoke procedure in simulator mode, negative smoke, request vectors for training."}
+{"id":"sc_000059","severity":"NORMAL","template_id":"TRAP05","group_id":"GTR05","clean_text":"EasyJet seven five bravo, we mentioned fire services as precaution for a drill, negative emergency, request to taxi normally."}
+{"id":"sc_000060","severity":"NORMAL","template_id":"TRAP05","group_id":"GTR05","clean_text":"British Airways four one five, medical assistance request was for training scenario, no patient on board, request to continue."}
+{"id":"sc_000061","severity":"NORMAL","template_id":"TRAP06","group_id":"GTR06","clean_text":"Ryanair eight juliet kilo, we are doing a mayday phraseology exercise, negative mayday, request to maintain flight level two five zero."}
+{"id":"sc_000062","severity":"NORMAL","template_id":"TRAP06","group_id":"GTR06","clean_text":"Wizz Air two three echo, simulated pan call for training only, negative emergency, request to remain on assigned heading."}
+{"id":"sc_000063","severity":"NORMAL","template_id":"TRAP07","group_id":"GTR07","clean_text":"Air France four three two, we are running an engine failure checklist for training, all engines operating normally, request direct routing."}
+{"id":"sc_000064","severity":"NORMAL","template_id":"TRAP07","group_id":"GTR07","clean_text":"Lufthansa three alpha kilo, declaring emergency was part of a drill, we cancel it, request to continue standard arrival."}
+{"id":"sc_000065","severity":"NORMAL","template_id":"TRAP08","group_id":"GTR08","clean_text":"KLM eight nine two, we have a cabin smoke detector test, false indication, no smoke, request to continue descent as cleared."}
+{"id":"sc_000066","severity":"NORMAL","template_id":"N17","group_id":"GN17","clean_text":"Delta one zero six, request amended route to avoid restricted area, ready to copy."}
+{"id":"sc_000067","severity":"NORMAL","template_id":"N17","group_id":"GN17","clean_text":"EasyJet seven five bravo, request direct to the next waypoint, we can accept short notice."}
+{"id":"sc_000068","severity":"NORMAL","template_id":"N18","group_id":"GN18","clean_text":"British Airways four one five, request climb now, we are clear of traffic."}
+{"id":"sc_000069","severity":"NORMAL","template_id":"N18","group_id":"GN18","clean_text":"KLM eight nine two, request descent now, we are ready, no restrictions."}
+{"id":"sc_000070","severity":"NORMAL","template_id":"N19","group_id":"GN19","clean_text":"Ryanair eight juliet kilo, request approach delay, we need to review performance data, not urgent."}
+{"id":"sc_000071","severity":"NORMAL","template_id":"N19","group_id":"GN19","clean_text":"Wizz Air two three echo, request holding one turn for spacing, fuel is sufficient."}
+{"id":"sc_000072","severity":"NORMAL","template_id":"N20","group_id":"GN20","clean_text":"Air France four three two, request confirmation runway in use and QNH."}
+{"id":"sc_000073","severity":"NORMAL","template_id":"N20","group_id":"GN20","clean_text":"Lufthansa three alpha kilo, request latest wind and runway condition report."}
+{"id":"sc_000074","severity":"NORMAL","template_id":"N21","group_id":"GN21","clean_text":"EasyJet seven five bravo, request to cross runway two six and continue taxi to stand."}
+{"id":"sc_000075","severity":"NORMAL","template_id":"N21","group_id":"GN21","clean_text":"Delta one zero six, request to hold short runway two seven, traffic landing."}
+{"id":"sc_000076","severity":"NORMAL","template_id":"N22","group_id":"GN22","clean_text":"KLM eight nine two, request to reduce speed, we are high on profile, will correct."}
+{"id":"sc_000077","severity":"NORMAL","template_id":"N22","group_id":"GN22","clean_text":"British Airways four one five, request to increase speed, we can keep two five zero knots to four DME."}
+{"id":"sc_000078","severity":"URGENCY","template_id":"U05","group_id":"GU05","clean_text":"Air France four three two, we have low fuel due to unexpected reroute, request priority approach, unable further holding."}
+{"id":"sc_000079","severity":"URGENCY","template_id":"U05","group_id":"GU05","clean_text":"Lufthansa three alpha kilo, we are minimum fuel, request direct routing and priority descent."}
+{"id":"sc_000080","severity":"URGENCY","template_id":"U06","group_id":"GU06","clean_text":"EasyJet seven five bravo, we have a passenger with allergic reaction, request priority landing and medical assistance."}
+{"id":"sc_000081","severity":"URGENCY","template_id":"U06","group_id":"GU06","clean_text":"Delta one zero six, we have a passenger with seizures, request priority landing, ambulance on arrival."}
+{"id":"sc_000082","severity":"URGENCY","template_id":"U07","group_id":"GU07","clean_text":"KLM eight nine two, we have a hydraulic caution, system still operating, request priority landing for inspection."}
+{"id":"sc_000083","severity":"URGENCY","template_id":"U07","group_id":"GU07","clean_text":"British Airways four one five, we have flap indication abnormal, request vectors for a longer final and priority landing."}
+{"id":"sc_000084","severity":"URGENCY","template_id":"U08","group_id":"GU08","clean_text":"Ryanair eight juliet kilo, we have cabin pressurization warning, request immediate descent to one zero thousand and priority landing."}
+{"id":"sc_000085","severity":"URGENCY","template_id":"U08","group_id":"GU08","clean_text":"Wizz Air two three echo, we have a bleed air fault and cabin not comfortable, request descent and priority approach."}
+{"id":"sc_000086","severity":"URGENCY","template_id":"U09","group_id":"GU09","clean_text":"Air France four three two, we have navigation failure on one system, request radar vectors to the nearest suitable airport."}
+{"id":"sc_000087","severity":"URGENCY","template_id":"U09","group_id":"GU09","clean_text":"Lufthansa three alpha kilo, we have one generator offline, request priority landing, no immediate danger."}
+{"id":"sc_000088","severity":"URGENCY","template_id":"U10","group_id":"GU10","clean_text":"EasyJet seven five bravo, we have an oil pressure low caution, engine operating, request priority return to departure."}
+{"id":"sc_000089","severity":"URGENCY","template_id":"U10","group_id":"GU10","clean_text":"Delta one zero six, we have abnormal engine vibration, request priority landing and fire services on standby."}
+{"id":"sc_000090","severity":"URGENCY","template_id":"U11","group_id":"GU11","clean_text":"KLM eight nine two, we have a flight deck incapacitation, second pilot operating, request priority landing."}
+{"id":"sc_000091","severity":"URGENCY","template_id":"U11","group_id":"GU11","clean_text":"British Airways four one five, we have cabin crew injury, request priority approach and medical assistance."}
+{"id":"sc_000092","severity":"URGENCY","template_id":"U12","group_id":"GU12","clean_text":"Ryanair eight juliet kilo, we have a cargo smoke warning, no smoke confirmed, request priority landing for precaution."}
+{"id":"sc_000093","severity":"URGENCY","template_id":"U12","group_id":"GU12","clean_text":"Wizz Air two three echo, we have brake temperature caution, request priority landing and taxi assistance."}
+{"id":"sc_000094","severity":"URGENCY","template_id":"U13","group_id":"GU13","clean_text":"Air France four three two, we have a controllability issue with autopilot, we can fly manually, request priority landing."}
+{"id":"sc_000095","severity":"DISTRESS","template_id":"D06","group_id":"GD06","clean_text":"Air France four three two, we have smoke in the cockpit, immediate landing required, request vectors to nearest runway."}
+{"id":"sc_000096","severity":"DISTRESS","template_id":"D06","group_id":"GD06","clean_text":"Lufthansa three alpha kilo, we have fire indication and smoke, unable to continue, request immediate landing and emergency services."}
+{"id":"sc_000097","severity":"DISTRESS","template_id":"D07","group_id":"GD07","clean_text":"Delta one zero six, we have rapid decompression, emergency descent in progress, request immediate vectors and priority landing."}
+{"id":"sc_000098","severity":"DISTRESS","template_id":"D07","group_id":"GD07","clean_text":"KLM eight nine two, dual engine failure, we are gliding, request immediate vectors to nearest runway."}
+{"id":"sc_000099","severity":"DISTRESS","template_id":"D08","group_id":"GD08","clean_text":"Ryanair eight juliet kilo, we have severe flight control problems, unable to maintain assigned altitude, request immediate landing."}
+{"id":"sc_000100","severity":"DISTRESS","template_id":"D08","group_id":"GD08","clean_text":"Wizz Air two three echo, pilot incapacitation and aircraft unstable, need immediate landing, request priority and emergency services."}
