@@ -1,0 +1,17 @@
+[project]
+name = "atc-severity-classifier"
+version = "0.1.0"
+description = "Live ATC transcription and severity classification."
+requires-python = ">=3.14"
+dependencies = [
+    "accelerate>=0.30.0",
+    "certifi>=2026.2.25",
+    "faster-whisper>=1.2.1",
+    "numpy>=1.26.0",
+    "openai-whisper>=20240930",
+    "pyttsx3>=2.90",
+    "scikit-learn>=1.4.0",
+    "sounddevice>=0.4.7",
+    "torch>=2.2.0",
+    "transformers>=4.40.0",
+]
